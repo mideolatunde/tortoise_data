@@ -66,7 +66,7 @@ The following steps were performed for this project:
 - Cleaned the column headers 
 
 3. Data Visualization  
-- Visualised the multiple plots.
+- Visualised multiple plots.
 
 
 ## 🔍 Key Insights  
