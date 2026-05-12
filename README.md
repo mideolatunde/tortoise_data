@@ -1,8 +1,8 @@
 #  Nightingale Dataset Recreation
 
 ## &#128279; Project Overview
-The study focuses on the exploratory analysis of Hermann's tortoise living on a small island called Golem 
-Grad in Lake Prespa, located in North Macedonia.
+The study focuses on the exploratory data analysis of Hermann's tortoise living on a small island called Golem 
+Grad in Lake Prespa, located in North Macedonia. 
 
 ## &#128279; Authors
 * Ayomide Olatunde
@@ -20,9 +20,9 @@ Grad in Lake Prespa, located in North Macedonia.
 
 
 ## &#128194; Dataset Description
-**Source**: clutch_size.csv, tortoise_body_condition.csv
-**Records**: 59 entries in the clutch dataset and 10174 entries in tortoise body.
-**Columns**: 7 columns in the clutch dataset and 9 columns in the tortoise body.
+**Source**: clutch_size.csv, tortoise_body_condition.csv  
+**Records**: 59 entries in the clutch dataset and 10174 entries in tortoise body.  
+**Columns**: 7 columns in the clutch dataset and 9 columns in the tortoise body.  
 
 #### **Columns**  
 The clutch dataset had the following columns:  
@@ -137,5 +137,6 @@ py -m jupyter lab
 - **Course**: She Code Africa Academy Program (Data Science Track)
 - **Facilitator**: Ifeoma Egbogah
 
+**#tidytuesday** 
 
 
